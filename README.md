@@ -37,12 +37,12 @@ const hitesh = {
 ## 📊 GitHub stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=HiteshKumar766&show_icons=true&theme=dark&hide_border=true&title_color=2dd4bf&icon_color=f59e0b" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=HiteshKumar766&layout=compact&theme=dark&hide_border=true&title_color=2dd4bf" alt="Top languages" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=HiteshKumar766&theme=dark&hide_border=true&ring=2DD4BF&fire=F59E0B&currStreakLabel=2DD4BF" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=HiteshKumar766&theme=dark&hide_border=true" alt="Streak" />
   <br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HiteshKumar766&bg_color=0d1117&color=2dd4bf&line=f59e0b&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+  <img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contribution graph" />
 </div>
 
 ## 🐍 Snake eating my contributions
